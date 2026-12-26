@@ -87,7 +87,10 @@ cd fast && ..\..\.venv\Scripts\python.exe setup_fast.py build_ext --inplace
 cd gsbsim && ..\..\..\.venv\Scripts\python.exe setup_sim.py build_ext --inplace
 ```
 
-Third-party parts and licences: [NOTICE.md](NOTICE.md).
+## Licence
+
+This project's own code is under the [MIT licence](LICENSE). Third-party parts,
+including the vision model, keep their own licences: see [NOTICE.md](NOTICE.md).
 
 ---
 
@@ -122,5 +125,9 @@ Third-party parts and licences: [NOTICE.md](NOTICE.md).
 4. إذا كلشي تمام شغّل اللعب الحقيقي. زر **STOP BOT** يوقفه فوراً.
 
 معايرة الشاشة مقاسة على لابتوب واحد (حجم اللعبة 974x548). إذا حجم الشاشة عندك يختلف، ممكن تحتاج تعيد المعايرة.
+
+### الرخصة
+
+كود المشروع برخصة [MIT](LICENSE): تكدر تستعمله وتعدله وتنشره بشرط تبقي نص الرخصة. الأجزاء المأخوذة من غيرنا، ومنها موديل الرؤية، إلها رخصها الخاصة بملف [NOTICE.md](NOTICE.md).
 
 </div>

@@ -1,5 +1,7 @@
 # Third-party parts
 
+The MIT licence in `LICENSE` covers this project's own code. It does not cover the parts below.
+
 | Part | Where | Licence |
 |---|---|---|
 | RLS2D-PhysicsGym (2D simulator) | `goal-scoring-brain/vendor/` | MIT (its own LICENSE file) |
