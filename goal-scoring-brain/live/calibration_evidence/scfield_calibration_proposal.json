@@ -1,0 +1,312 @@
+{
+ "schema": "gsb.scfield_calibration_proposal.v1",
+ "created": "2026-12-06 11:17:01",
+ "approved": false,
+ "note": "PROPOSAL ONLY. Review and approve in the launcher (Calibration & approvals).",
+ "recording": "live/calibration_evidence/run_20261205-233946_test.json",
+ "recording_sha256": "12c883d937278ffa1b76dffb5ef6d43722e806ff1e274da73bd7b3e2b2b65533",
+ "viewport": [
+  974,
+  548
+ ],
+ "scfield_calibration": {
+  "viewport_w": 974,
+  "viewport_h": 548,
+  "beta_per_px": 0.02023,
+  "origin_K_diam": 9.8273,
+  "goal_left_x_diam": -7.4461,
+  "goal_right_x_diam": 7.4461,
+  "goal_bottom_z_diam": 2.694,
+  "goal_h_over_d": 3.7337,
+  "ref1_width_A": 9.9001,
+  "sigma_zoom_ball": 0.01,
+  "sigma_zoom_goal": 0.035,
+  "sigma_zoom_ref1": 0.0146,
+  "max_proxy_disagreement": 0.1,
+  "max_zoom_jump": 0.1,
+  "max_zoom_age_s": 0.5,
+  "max_route_disagreement_diam": 0.6,
+  "vertical_hold_s": 0.5,
+  "K_anchor_u_r1_px": null,
+  "sigma_beta": null,
+  "sigma_K_diam": null
+ },
+ "evidence": {
+  "dolly_fit": {
+   "beta_per_px": 0.02023,
+   "beta_ci95_left": [
+    0.017293,
+    0.021778
+   ],
+   "beta_ci95_right": [
+    0.016613,
+    0.021177
+   ],
+   "K_goal_midpoint": 9.8273,
+   "K_kickoff": 10.1705,
+   "origin_note": "X = 0 is the goal-landmark midpoint (training contract); the kickoff ball then sits 0.34 diameters toward the attacked goal",
+   "goal_spacing_direct_diam": 15.189,
+   "goal_spacing_model_diam": 14.892
+  },
+  "vertical": {
+   "frames": 990,
+   "grounded_frames": 621,
+   "grounded_seconds": 35,
+   "assumption": "car grounded when the goal bottom is >= 2.0 diameters above its bottom edge",
+   "usable": true,
+   "bottom_diam": [
+    2.554,
+    2.694,
+    2.721
+   ],
+   "top_diam": [
+    6.142,
+    6.192,
+    6.244
+   ],
+   "height_diam": [
+    3.451,
+    3.508,
+    3.706
+   ]
+  },
+  "measured_constants": {
+   "ref1_width_A": 9.9001,
+   "ref1_width_A_frames": 1627,
+   "ref1_proxy_rel_error_median": 0.0146,
+   "goal_h_over_d": 3.7337,
+   "goal_h_over_d_frames": 549,
+   "goal_proxy_rel_error_median": 0.035,
+   "ball_zoom_rel_step_median": 0.0069
+  },
+  "gates_are_analysis_values": {
+   "max_proxy_disagreement": 0.1,
+   "max_zoom_jump": 0.1,
+   "max_zoom_age_s": 0.5,
+   "max_route_disagreement_diam": 0.6
+  },
+  "coverage_by_vertical_hold_s": {
+   "0.0": {
+    "frames": 5992,
+    "states": {
+     "VERIFIED": 1341,
+     "HORIZONTAL_ONLY": 1935,
+     "MISSING": 2695,
+     "INVALID": 21
+    },
+    "verified_share": 0.224,
+    "horizontal_share": 0.547,
+    "invalid_share": 0.0035,
+    "ball_lowest_centre_cm_p1": 149.5,
+    "reason_counts": {
+     "vertical_reference_unavailable": 1935,
+     "single_proxy_without_recent_ball": 1191,
+     "proxy_zoom_jumps": 906,
+     "no_zoom_source": 529,
+     "zoom_proxies_disagree": 53,
+     "ball_routes_disagree": 17,
+     "no_horizontal_reference": 16,
+     "car_routes_disagree": 4
+    }
+   },
+   "0.25": {
+    "frames": 5992,
+    "states": {
+     "VERIFIED": 1533,
+     "MISSING": 2695,
+     "INVALID": 21,
+     "HORIZONTAL_ONLY": 1743
+    },
+    "verified_share": 0.256,
+    "horizontal_share": 0.547,
+    "invalid_share": 0.0035,
+    "ball_lowest_centre_cm_p1": 148.0,
+    "reason_counts": {
+     "vertical_reference_unavailable": 1743,
+     "single_proxy_without_recent_ball": 1191,
+     "proxy_zoom_jumps": 906,
+     "no_zoom_source": 529,
+     "zoom_proxies_disagree": 53,
+     "ball_routes_disagree": 17,
+     "no_horizontal_reference": 16,
+     "car_routes_disagree": 4
+    }
+   },
+   "0.5": {
+    "frames": 5992,
+    "states": {
+     "VERIFIED": 1672,
+     "MISSING": 2695,
+     "INVALID": 21,
+     "HORIZONTAL_ONLY": 1604
+    },
+    "verified_share": 0.279,
+    "horizontal_share": 0.547,
+    "invalid_share": 0.0035,
+    "ball_lowest_centre_cm_p1": 149.3,
+    "reason_counts": {
+     "vertical_reference_unavailable": 1604,
+     "single_proxy_without_recent_ball": 1191,
+     "proxy_zoom_jumps": 906,
+     "no_zoom_source": 529,
+     "zoom_proxies_disagree": 53,
+     "ball_routes_disagree": 17,
+     "no_horizontal_reference": 16,
+     "car_routes_disagree": 4
+    }
+   },
+   "1.0": {
+    "frames": 5992,
+    "states": {
+     "VERIFIED": 1910,
+     "MISSING": 2695,
+     "INVALID": 21,
+     "HORIZONTAL_ONLY": 1366
+    },
+    "verified_share": 0.319,
+    "horizontal_share": 0.547,
+    "invalid_share": 0.0035,
+    "ball_lowest_centre_cm_p1": 149.8,
+    "reason_counts": {
+     "vertical_reference_unavailable": 1366,
+     "single_proxy_without_recent_ball": 1191,
+     "proxy_zoom_jumps": 906,
+     "no_zoom_source": 529,
+     "zoom_proxies_disagree": 53,
+     "ball_routes_disagree": 17,
+     "no_horizontal_reference": 16,
+     "car_routes_disagree": 4
+    }
+   }
+  },
+  "vertical_hold_validation": [
+   {
+    "hold_s": [
+     0.0,
+     0.25
+    ],
+    "pairs": 1316,
+    "error_diam_p50": 0.019,
+    "error_diam_p90": 0.094
+   },
+   {
+    "hold_s": [
+     0.25,
+     0.5
+    ],
+    "pairs": 1150,
+    "error_diam_p50": 0.117,
+    "error_diam_p90": 0.377
+   },
+   {
+    "hold_s": [
+     0.5,
+     1.0
+    ],
+    "pairs": 976,
+    "error_diam_p50": 0.194,
+    "error_diam_p90": 0.609
+   },
+   {
+    "hold_s": [
+     1.0,
+     2.0
+    ],
+    "pairs": 736,
+    "error_diam_p50": 0.246,
+    "error_diam_p90": 1.005
+   }
+  ],
+  "kickoff_evidence_availability": [
+   {
+    "kickoff_at_s": 0.9,
+    "static_ball_s": 2.8,
+    "longest_consecutive_frames": 6,
+    "seconds_to_5_10_15_frames": [
+     0.1,
+     null,
+     null
+    ],
+    "own_half_premise_ends_s": 0.0
+   },
+   {
+    "kickoff_at_s": 7.6,
+    "static_ball_s": 28.68,
+    "longest_consecutive_frames": 75,
+    "seconds_to_5_10_15_frames": [
+     0.47,
+     0.58,
+     0.7
+    ],
+    "own_half_premise_ends_s": 0.37
+   },
+   {
+    "kickoff_at_s": 43.8,
+    "static_ball_s": 6.37,
+    "longest_consecutive_frames": 33,
+    "seconds_to_5_10_15_frames": [
+     2.65,
+     2.77,
+     2.9
+    ],
+    "own_half_premise_ends_s": 4.68
+   },
+   {
+    "kickoff_at_s": 56.4,
+    "static_ball_s": 18.38,
+    "longest_consecutive_frames": 23,
+    "seconds_to_5_10_15_frames": [
+     0.1,
+     0.23,
+     0.37
+    ],
+    "own_half_premise_ends_s": 3.96
+   },
+   {
+    "kickoff_at_s": 77.9,
+    "static_ball_s": 16.55,
+    "longest_consecutive_frames": 49,
+    "seconds_to_5_10_15_frames": [
+     0.1,
+     0.23,
+     0.35
+    ],
+    "own_half_premise_ends_s": null
+   },
+   {
+    "kickoff_at_s": 101.8,
+    "static_ball_s": 17.05,
+    "longest_consecutive_frames": 27,
+    "seconds_to_5_10_15_frames": [
+     3.0,
+     3.13,
+     3.25
+    ],
+    "own_half_premise_ends_s": 3.98
+   },
+   {
+    "kickoff_at_s": 122.0,
+    "static_ball_s": 11.53,
+    "longest_consecutive_frames": 61,
+    "seconds_to_5_10_15_frames": [
+     2.3,
+     2.45,
+     2.58
+    ],
+    "own_half_premise_ends_s": 3.63
+   },
+   {
+    "kickoff_at_s": 138.2,
+    "static_ball_s": 15.07,
+    "longest_consecutive_frames": 20,
+    "seconds_to_5_10_15_frames": [
+     2.62,
+     2.93,
+     3.07
+    ],
+    "own_half_premise_ends_s": 5.2
+   }
+  ],
+  "cm_scale_per_diameter": 285.98
+ }
+}

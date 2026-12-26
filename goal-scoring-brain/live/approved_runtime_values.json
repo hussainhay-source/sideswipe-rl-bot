@@ -1,0 +1,233 @@
+{
+ "schema": "gsb.approved_runtime_values.v2",
+ "approved_by_operator": true,
+ "approved_at": "2026-12-10 13:19:04",
+ "field": "scfield",
+ "evidence": [
+  "live/calibration_evidence/scfield_calibration_proposal.json"
+ ],
+ "notes": "approved in the GSB launcher",
+ "proposal_sources": {
+  "s2": "GSB-S9-APPROVAL-DECISIONS.md section 1",
+  "s4": "S9 section 2 + S.C. Field kickoff evidence",
+  "calibration": "live_artifacts/scfield_calibration_proposal.json",
+  "tracking_limits": "GSB-TRACKING-LIMITS-INVESTIGATION.md",
+  "decisions": {
+   "max_decision_frame_age_s": "APPROVE",
+   "max_frame_gap_s": "APPROVE",
+   "max_future_timestamp_s": "APPROVE",
+   "freshness_escalation_s": "APPROVE",
+   "capture_stall_s": "APPROVE",
+   "capture_dead_s": "APPROVE",
+   "loop_stage_limit_s": "APPROVE",
+   "max_predicted_frames": "APPROVE",
+   "max_time_since_measured_s": "APPROVE",
+   "require_confirmed_ball": "APPROVE",
+   "min_confirmed_hits": "APPROVE",
+   "sustained_loss_s": "APPROVE",
+   "metrics_window": "APPROVE",
+   "watchdog_tick_s": "APPROVE",
+   "watchdog_heartbeat_limit_s": "APPROVE",
+   "setup_stage_limit_s": "APPROVE",
+   "kickoff_frames": "APPROVE",
+   "kickoff_window_s": "APPROVE",
+   "viewport_w": "APPROVE",
+   "viewport_h": "APPROVE",
+   "beta_per_px": "APPROVE",
+   "origin_K_diam": "APPROVE",
+   "goal_left_x_diam": "APPROVE",
+   "goal_right_x_diam": "APPROVE",
+   "goal_bottom_z_diam": "CHANGE",
+   "goal_h_over_d": "APPROVE",
+   "ref1_width_A": "APPROVE",
+   "sigma_zoom_ball": "APPROVE",
+   "sigma_zoom_goal": "APPROVE",
+   "sigma_zoom_ref1": "APPROVE",
+   "max_proxy_disagreement": "APPROVE",
+   "max_zoom_jump": "APPROVE",
+   "max_zoom_age_s": "APPROVE",
+   "max_route_disagreement_diam": "APPROVE",
+   "vertical_hold_s": "CHANGE",
+   "K_anchor_u_r1_px": "APPROVE",
+   "sigma_beta": "APPROVE",
+   "sigma_K_diam": "APPROVE",
+   "floor_edge_a_per_d": "CHANGE",
+   "floor_edge_b_px": "CHANGE",
+   "x_cm_per_diam": "CHANGE",
+   "z_cm_per_diam": "CHANGE"
+  },
+  "evidence_basis": "existing_recordings",
+  "measurement": "existing recordings: CURRENT pipeline run_20261205-224406_test.json, run_20261205-225215_test.json, run_20261205-233946_test.json; LEGACY stage-timing bounds live_match_metrics_test.json (older pipeline; bounds only, not per-frame measurements)",
+  "provenance": [
+   {
+    "path": "live_artifacts/launcher_runs/run_20261205-174507_test.json",
+    "kind": "rejected",
+    "reason": "only 0 processed frames",
+    "context": {}
+   },
+   {
+    "path": "live_artifacts/launcher_runs/run_20261205-174601_test.json",
+    "kind": "rejected",
+    "reason": "only 0 processed frames",
+    "context": {}
+   },
+   {
+    "path": "live_artifacts/launcher_runs/run_20261205-174623_test.json",
+    "kind": "rejected",
+    "reason": "only 0 processed frames",
+    "context": {}
+   },
+   {
+    "path": "live_artifacts/launcher_runs/run_20261205-174732_test.json",
+    "kind": "rejected",
+    "reason": "only 0 processed frames",
+    "context": {}
+   },
+   {
+    "path": "live_artifacts/launcher_runs/run_20261205-174802_test.json",
+    "kind": "rejected",
+    "reason": "only 0 processed frames",
+    "context": {}
+   },
+   {
+    "path": "live_artifacts/launcher_runs/run_20261205-181845_test.json",
+    "kind": "rejected",
+    "reason": "older pipeline (no false-ball filter / record v1): its ball data is contaminated by the HUD overlay",
+    "context": {}
+   },
+   {
+    "path": "live_artifacts/launcher_runs/run_20261205-224406_test.json",
+    "kind": "current",
+    "reason": "current detection/tracking pipeline (filter, v2/v3 record, same weights/tracker/capture, same aspect)",
+    "context": {
+     "schema": "gsb.calibration_inputs.v2",
+     "viewport": [
+      974,
+      548
+     ],
+     "frames": 7058,
+     "duration_s": 180.6,
+     "first_frame_perf_counter_s": 44767.674442,
+     "file_mtime": 1796499846.8513043
+    }
+   },
+   {
+    "path": "live_artifacts/launcher_runs/run_20261205-225215_test.json",
+    "kind": "current",
+    "reason": "current detection/tracking pipeline (filter, v2/v3 record, same weights/tracker/capture, same aspect)",
+    "context": {
+     "schema": "gsb.calibration_inputs.v2",
+     "viewport": [
+      974,
+      548
+     ],
+     "frames": 6720,
+     "duration_s": 175.2,
+     "first_frame_perf_counter_s": 45261.585285,
+     "file_mtime": 1796500335.4522967
+    }
+   },
+   {
+    "path": "live_artifacts/launcher_runs/run_20261205-233946_test.json",
+    "kind": "current",
+    "reason": "current detection/tracking pipeline (filter, v2/v3 record, same weights/tracker/capture, same aspect)",
+    "context": {
+     "schema": "gsb.calibration_inputs.v3",
+     "viewport": [
+      974,
+      548
+     ],
+     "frames": 5992,
+     "duration_s": 154.6,
+     "first_frame_perf_counter_s": 48133.584742,
+     "file_mtime": 1796503187.5553195
+    }
+   },
+   {
+    "path": "live_artifacts/live_match_metrics.json",
+    "kind": "rejected",
+    "reason": "no frame-queue age (the decision-age bound needs it)",
+    "context": {}
+   },
+   {
+    "path": "live_artifacts/live_match_metrics_candidate.json",
+    "kind": "rejected",
+    "reason": "only 73 timed frames",
+    "context": {}
+   },
+   {
+    "path": "live_artifacts/live_match_metrics_full_live_candidate.json",
+    "kind": "rejected",
+    "reason": "only 0 timed frames",
+    "context": {}
+   },
+   {
+    "path": "live_artifacts/live_match_metrics_test.json",
+    "kind": "legacy",
+    "reason": "older pipeline (no false-ball filter, ref-span calibration): stage-timing summaries used as BOUNDS only",
+    "context": {
+     "viewport": [
+      923,
+      519
+     ],
+     "timed_frames": 737,
+     "file_mtime": 1796326049.0435667
+    }
+   },
+   {
+    "path": "live_artifacts/live_match_metrics_v2.json",
+    "kind": "rejected",
+    "reason": "no frame-queue age (the decision-age bound needs it)",
+    "context": {}
+   }
+  ]
+ },
+ "runtime_limits": {
+  "max_decision_frame_age_s": 0.15,
+  "max_frame_gap_s": 0.15,
+  "max_future_timestamp_s": 0.01,
+  "freshness_escalation_s": 1.0,
+  "capture_stall_s": 0.25,
+  "capture_dead_s": 2.0,
+  "loop_stage_limit_s": 1.0,
+  "max_predicted_frames": 3,
+  "max_time_since_measured_s": 0.1,
+  "require_confirmed_ball": true,
+  "min_confirmed_hits": 2,
+  "sustained_loss_s": 6.0,
+  "metrics_window": 1800,
+  "watchdog_tick_s": 0.05,
+  "watchdog_heartbeat_limit_s": 0.5,
+  "setup_stage_limit_s": null
+ },
+ "orientation_evidence": {
+  "kickoff_frames": 10,
+  "kickoff_window_s": 3.5
+ },
+ "scfield_calibration": {
+  "viewport_w": 974,
+  "viewport_h": 548,
+  "beta_per_px": 0.02023,
+  "origin_K_diam": 9.8273,
+  "goal_left_x_diam": -7.4461,
+  "goal_right_x_diam": 7.4461,
+  "goal_bottom_z_diam": 2.26,
+  "goal_h_over_d": 3.7337,
+  "ref1_width_A": 9.9001,
+  "sigma_zoom_ball": 0.01,
+  "sigma_zoom_goal": 0.035,
+  "sigma_zoom_ref1": 0.0146,
+  "max_proxy_disagreement": 0.1,
+  "max_zoom_jump": 0.1,
+  "max_zoom_age_s": 0.5,
+  "max_route_disagreement_diam": 0.6,
+  "vertical_hold_s": 0.25,
+  "floor_edge_a_per_d": 2.703,
+  "floor_edge_b_px": -93.419,
+  "x_cm_per_diam": 262.0,
+  "z_cm_per_diam": 306.0,
+  "K_anchor_u_r1_px": null,
+  "sigma_beta": null,
+  "sigma_K_diam": null
+ }
+}

@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "game": "Rocket League Sideswipe",
+    "package": "com.Psyonix.RL2D",
+    "version": "1.12.5",
+    "versionCode": 504379,
+    "engine": "Unreal Engine 4.27 (cooked, unversioned, Android ASTC)",
+    "extracted_from": "assets/main.obb.png -> pakchunk0-Android_ASTC.pak (v11, 24240 entries)",
+    "extraction_date": "2026-11-07",
+    "notes": [
+      "All values below are read directly from cooked .uasset/.uexp files unless marked CALIBRATED.",
+      "Unreal units are centimetres. The simulator runs Box2D in metres (1 m = 100 cm).",
+      "Level packages (maps / Field_* assets) have obfuscated export data, so spline-chain arena geometry could not be extracted statically. Arena numbers below are derived from SM_BSC_Field_* mesh bounds."
+    ]
+  },
+
+  "engine": {
+    "fixed_timestep": 0.033333,
+    "tick_hz": 30,
+    "max_num_fixed_steps": 10,
+    "b_substepping": false,
+    "max_substep_delta_time": 0.016667,
+    "max_substeps": 6,
+    "gravity_cm_s2": -980.0,
+    "terminal_velocity": 4000.0,
+    "max_angular_velocity_deg_s": 3600.0,
+    "bounce_threshold_velocity": 200.0,
+    "friction_combine": "Average",
+    "restitution_combine": "Average",
+    "b_disable_physx": true,
+    "physical_surfaces": [
+      "Ground_Default", "Ground_BBall", "ForceField", "Rim_Default",
+      "Rim_BBall", "Ground_DropShot", "Panel_Dropshot", "Backboard_BBall"
+    ],
+    "source": "pak_data/04458.bin (DefaultEngine.ini: PhysicsSettings)"
+  },
+
+  "ball": {
+    "radius_cm": 150.0,
+    "friction": 0.5,
+    "restitution": 0.5,
+    "density": 0.005,
+    "mass_scale": 0.25,
+    "gravity_scale": 0.9,
+    "bullet": true,
+    "static_level_restitution_override": 0.7,
+    "vehicle_friction_override": 0.5,
+    "hard_velocity_cap_cm_s": 2800.0,
+    "soft_velocity_cap_cm_s": 1380.0,
+    "soft_velocity_cap_drag_scaler": 220.0,
+    "should_drag_oppose_gravity": true,
+    "hard_angular_velocity_cap_rad_s": 8.0,
+    "soft_angular_velocity_cap_drag_scaler": 20.0,
+    "ground_hit_angle_limit_deg": 10.0,
+    "hit_sound_normal_impulse_min": 0.015,
+    "source": "pak_data/06054.bin + 06055.bin (BP_Ball CDO and Ball2DBodyComponent_RL)"
+  },
+
+  "vehicle": {
+    "default_physics_data": {
+      "body_polygon_cm": [[-85.0, -25.0], [85.0, -25.0], [85.0, 35.0], [-85.0, 35.0]],
+      "body_type": "Dynamic",
+      "fixture_friction": 0.65,
+      "fixture_restitution": 0.0,
+      "fixture_density": 1.0,
+      "collision_category": "Car",
+      "collision_group": "None",
+      "suspension_length_cm": 65.0,
+      "spring_stiffness": 4.0,
+      "spring_damping": 0.3,
+      "max_ground_surface_angle_deg": 179.0,
+      "suspension_distance_from_origin_cm": [75.0, 25.0],
+      "source": "pak_data/06397.bin + 06398.bin (BP_DefaultVehiclePhysicsData)"
+    },
+    "merc_physics_data": {
+      "body_polygon_cm": [[-120.0, -40.0], [120.0, -40.0], [120.0, 40.0], [-120.0, 40.0]],
+      "fixture_friction": 0.2,
+      "suspension_length_cm": 50.0,
+      "suspension_distance_from_origin_cm": [110.0, 35.0],
+      "source": "pak_data/06399.bin + 06400.bin (BP_VehicleSimData_Merc)"
+    },
+    "runtime_body": {
+      "body_type": "Kinematic",
+      "bullet": true,
+      "mass_override_center": true,
+      "collides_with": ["StaticLevel", "Ball", "StaticLevel_CarOnly"],
+      "source": "BP_Vehicle.PhysicsBody (VehicleBodyComponent_RL)"
+    },
+    "drive": {
+      "max_drive_speed_cm_s": 1450.0,
+      "move_force_scaler": 38.0,
+      "brake_force_scaler": 3.0,
+      "hard_velocity_cap_cm_s": 2800.0,
+      "soft_velocity_cap_cm_s": 1600.0,
+      "soft_velocity_cap_drag_scaler": 300.0,
+      "sticky_wheel_force_scaler": null,
+      "sticky_wheel_input_angle_limit": null,
+      "source": "pak_data/06070.bin + 06071.bin (BP_Vehicle CDO)"
+    },
+    "jump": {
+      "jump_force_scale": 24.0,
+      "jump_impulse_scale": 4.0,
+      "jump_force_time_s": 0.25,
+      "jump_delay_s": 0.075,
+      "jump_velocity_cancel_scaler": 0.9,
+      "jump_brake_scaler": 0.15,
+      "apply_jump_force_along_jump_axis": true,
+      "max_jumps": 2,
+      "source": "BP_Vehicle CDO + DefaultGame.ini VehicleSettings_RL (MaxJumps)"
+    },
+    "dodge": {
+      "di_speed_cap_cm_s": 1850.0,
+      "di_free_fall_impulse_down": 0.3,
+      "di_has_boost_impulse_down": 0.25,
+      "allow_di_with_boost_fuel": true,
+      "boost_di_safety_buffer_time": 0.1,
+      "dodge_di_safety_buffer_time": 0.1,
+      "dodge_safety_time_s": 0.25,
+      "dodge_safety_clamp_angle_deg": 180.0,
+      "dodge_perpendicular_velocity_cancel_scaler": [0.15, 0.9],
+      "post_dodge_collision_duration_s": 0.5,
+      "favor_input_dodge_angle_deg": 30.0,
+      "source": "BP_Vehicle CDO + DefaultGame.ini VehicleSettings_RL"
+    },
+    "air": {
+      "air_torque": 2000.0,
+      "air_damping": 2.5,
+      "air_roll_speed": 525.0,
+      "target_body_component_name": "PhysicsBody",
+      "source": "BP_Vehicle.BodyAirControlComponent (BodyAirControlComponent2D)"
+    }
+  },
+
+  "boost": {
+    "max_fuel": 100.0,
+    "consumption_per_second": 33.3,
+    "regen_per_second": 0.0,
+    "acceleration_cm_s2": 3500.0,
+    "speed_cap_cm_s": 2300.0,
+    "source": "NOT FOUND in assets/ini - native C++ defaults in libUE4.so. Values marked CALIBRATED.",
+    "calibrated": true
+  },
+
+  "curves": {
+    "brake_force": {
+      "keys": [[-6000.0, 35.0], [-1790.0, 10.0], [0.0, 0.0], [1790.0, 10.0], [6000.0, 35.0]],
+      "x_axis": "car speed along surface (cm/s)",
+      "source": "pak_data/06401.bin + 06402.bin (Curve_BrakeForce)"
+    },
+    "max_ground_speed": {
+      "keys": [[0.0, 0.0], [1.0, 1450.0]],
+      "x_axis": "normalised speed-mutator input",
+      "source": "pak_data/06403.bin + 06404.bin (Curve_MaxGroundSpeed)"
+    },
+    "normalized_drive_force": {
+      "keys": [[0.0, 1.0], [0.376, 0.872], [1.0, 0.0]],
+      "x_axis": "|speed| / max_drive_speed",
+      "source": "pak_data/06407.bin + 06408.bin (Curve_NormalizedDriveForce)"
+    }
+  },
+
+  "collision": {
+    "categories": {
+      "Car":                 ["Dynamic", "Ball", "StaticLevel", "ForceField_Car", "NonStickyStatic", "Car", "Goal", "StaticLevel_CarOnly"],
+      "Dynamic":             ["Ball", "Bullet", "StaticLevel", "ForceField_Car", "ForceField_Ball"],
+      "StaticLevel":         ["Car", "Ball", "Bullet", "Dynamic"],
+      "Ball":                ["Car", "Dynamic", "StaticLevel", "Fin", "Wheel", "Goal", "ForceField_Ball", "NonStickyStatic"],
+      "Bullet":              ["Bullet", "Dynamic", "StaticLevel"],
+      "Fin":                 ["Ball"],
+      "Wheel":               ["Ball"],
+      "Goal":                ["Ball", "Car"],
+      "ForceField_Car":      ["Car", "Dynamic"],
+      "ForceField_Ball":     ["Ball", "Dynamic"],
+      "NonStickyStatic":     ["Car", "Ball"],
+      "AudioSurface":        [],
+      "Ring":                [],
+      "StaticLevel_CarOnly": ["Car", "Dynamic"]
+    },
+    "source": "pak_data/05998.bin + 05999.bin (2DCollisionDefs CDO, 14 categories)"
+  },
+
+  "arena": {
+    "default": "longfield",
+    "source": "Derived from static-mesh ExtendedBounds (level spline data is obfuscated in cooked map packages)",
+    "notes": [
+      "goal_depth_cm is measured from the sideline (x = +/- pitch_half_width_cm) to the goal back plane. It is NOT the full length of the goal mesh (the mesh is ~645 cm long on both arenas and overlaps the pitch by ~137 cm).",
+      "goal_back_cm = pitch_half_width_cm + goal_depth_cm, the outermost goal geometry.",
+      "goal_front_cm is the inner face of the goal mesh, which pokes ~137 cm into the pitch.",
+      "The goal mouth / scoring plane is the sideline until a screenshot calibration proves otherwise.",
+      "Two complete collision layouts exist in the build: Basic (SM_BSC_Field_*) and LongField (SM_LongField_*). The other style sets (CityNeo, Mountain, Space, Tropical, Babby, ...) reuse one of these layouts and only swap materials."
+    ],
+    "profiles": {
+      "basic": {
+        "label": "Basic (BSC)",
+        "pitch_half_width_cm": 2129.4575,
+        "ceiling_height_cm": 2683.4106,
+        "goal_frame_x_cm": 2566.1606,
+        "goal_height_cm": 748.0,
+        "goal_depth_cm": 508.7095,
+        "goal_front_cm": 1992.7526,
+        "goal_back_cm": 2638.167,
+        "wall_x_cm": 2129.4575,
+        "corner_radius_cm": 390.0,
+        "meshes": {
+          "SM_BSC_Field_Pitch": {"pak": "04903", "origin": [0.0, 0.0, 1.4557], "extent": [2129.4575, 1375.8002, 0.0]},
+          "SM_BSC_Field_CeilingCircle": {"pak": "04889", "origin": [0.0, 0.0, 2683.4106], "extent": [1790.1099, 920.3074, 4.1495]},
+          "SM_BSC_Field_Goal": {"pak": "04891", "origin": [-1730.1148, 0.0002, 1398.9697], "extent": [1730.1158, 520.9362, 1410.5037]},
+          "SM_BSC_Field_GoalLower": {"pak": "04895", "origin": [-2315.46, 0.0002, 369.1398], "extent": [322.7074, 158.9671, 378.4346]},
+          "SM_BSC_Field_GoalOutline": {"pak": "04897", "origin": [-2566.1606, 0.0002, 1278.6748], "extent": [6.1606, 261.1614, 517.6351]},
+          "SM_BSC_Field_QtrPipe": {"pak": "04913", "origin": [-1282.3551, 978.0547, 190.4557], "extent": [1282.3551, 821.9434, 195.0]},
+          "SM_BSC_Field_Outside": {"pak": "04899", "origin": [0.0, -0.0002, -40.906], "extent": [3750.6523, 2771.5884, 25.047]}
+        }
+      },
+      "longfield": {
+        "label": "LongField (LF)",
+        "pitch_half_width_cm": 3408.002,
+        "ceiling_height_cm": 2683.411,
+        "goal_frame_x_cm": 3854.294,
+        "goal_height_cm": 747.6,
+        "goal_depth_cm": 506.661,
+        "goal_front_cm": 3269.249,
+        "goal_back_cm": 3914.663,
+        "wall_x_cm": 3408.002,
+        "corner_radius_cm": 390.0,
+        "meshes": {
+          "SM_LongField_Pitch": {"pak": "05404", "origin": [0.002, 0.0, 0.0], "extent": [3408.002, 1376.0, 0.0]},
+          "SM_LongField_Goal": {"pak": "05392", "origin": [-2368.3631, 0.0002, 1398.9697], "extent": [2368.3631, 520.9362, 1410.5037]},
+          "SM_LongField_GoalLower": {"pak": "05396", "origin": [-3591.9557, 0.0002, 369.1398], "extent": [322.7074, 158.9671, 378.4346]},
+          "SM_LongField_GoalFrame": {"pak": "05394", "origin": [-3854.2942, 0.0002, 1231.1416], "extent": [6.2151, 512.3396, 902.3593]},
+          "SM_LongField_CeilingCircle": {"pak": "05378", "origin": [-895.0549, 0.0, 2683.4106], "extent": [895.0549, 920.3074, 4.1495]},
+          "SM_LongField_QtrPipe": {"pak": "05406", "origin": [-1921.6259, -978.052, 189.0], "extent": [1921.6259, 821.9395, 195.0]},
+          "SM_LongField_Outside": {"pak": "05402", "origin": [0.0, 0.0, 0.002], "extent": [7600.1267, 2938.9731, 0.0]}
+        }
+      }
+    }
+  },
+
+  "calibration": {
+    "description": "Values that are native C++ and could not be read from cooked assets. Tune against recorded gameplay.",
+    "drive_accel_unit_cm_s2": 100.0,
+    "jump_impulse_unit_cm_s": 100.0,
+    "air_torque_accel_rad_s2": 10.0,
+    "ball_soft_cap_drag_rate_per_s": 22.0,
+    "ball_angular_drag_rate_per_s": 2.0,
+    "dodge_speed_cm_s": 1850.0,
+    "double_jump_scale": 1.0
+  }
+}

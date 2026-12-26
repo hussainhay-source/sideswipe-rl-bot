@@ -1,0 +1,51 @@
+{
+  "schema": "gsb.deployed_model.v1",
+  "note": "Deployment copy for live tests. The run directory is unchanged.",
+  "obs_dim": 116,
+  "action_nvec": [
+    3,
+    2,
+    2,
+    5
+  ],
+  "arenas": [
+    "scfield"
+  ],
+  "args": {
+    "episode_seconds": "120.0",
+    "max_goals": "99",
+    "orange_probability": "0.5",
+    "iterations_done": "576",
+    "action_repeat": "3",
+    "obs_delay_max_steps": "3",
+    "obs_drop_max": "0.3",
+    "heading_mode": "window",
+    "velocity_mode": "frame",
+    "stop_frac_max": "0.3",
+    "random_start_prob": "0.3",
+    "mirror_blue": "true",
+    "memory": "true",
+    "opponent_decide_every": "3"
+  },
+  "source": {
+    "run_dir": "live_v10g_20261216-013559",
+    "checkpoint": "iter_000576.npz",
+    "sha256": "dec85fc98458849e24e9cb285188420ba48c2ab53a364071c43733eb4c9e90ad",
+    "trainer": "scripts/train_league_fast.py (GSB_FAST_PHYSICS=1, GPU f32, separate critic)",
+    "env": "V10g: 3x1024 actor + separate 3x1024 critic (widened/deepened from V9N 7230), game rules, zero-sum opponent shot reward 2.5; school levels inherited"
+  },
+  "evaluation": "evaluation_artifacts/auto_strength/live_v10g_20261216-013559/ledger.json",
+  "evaluation_summary": "User-requested live test. V10g 576 check: vs champion 3456 0.533 (256 games), vs 6000 0.928, saves 0.516 (air saves 0.31/0.33), school 0.242, real attack 0.23.",
+  "hidden_sizes": [
+    1024,
+    1024,
+    1024
+  ],
+  "critic_hidden_sizes": [
+    1024,
+    1024,
+    1024
+  ],
+  "run_dir": "live_v10g",
+  "checkpoint": "iter_000576.npz"
+}

@@ -1,0 +1,11 @@
+# Python 3.11 (64-bit, Windows). PyTorch is installed first by setup.bat.
+numpy==2.4.6
+gymnasium==1.4.0
+box2d==2.3.10
+opencv-python==5.0.0.93
+ultralytics==8.4.208
+pillow==13.0.0
+psutil==7.2.2
+matplotlib==3.11.2
+pytest==9.2.0
+setuptools

@@ -1,0 +1,83 @@
+{
+ "schema": "gsb.field_regression_fingerprint.v1",
+ "generated_from": "code before the S.C. Field change (backup live_artifacts/backup_scfield_impl_20261206_105137)",
+ "steps": 400,
+ "cases": {
+  "ScreenEnv|basic|blue|chaser": {
+   "sha256": "77c5084460e755203e263abb95595acea9393cff985554949612da94940b89ff",
+   "goals": 2,
+   "score": {
+    "blue": 1,
+    "orange": 1
+   }
+  },
+  "ScreenEnv|basic|orange|chaser_strong": {
+   "sha256": "d7aaf489e29174404b42c35d132dfd2a46ebfaa1b194ace1ff061533f7ab6473",
+   "goals": 2,
+   "score": {
+    "blue": 2,
+    "orange": 0
+   }
+  },
+  "ScreenEnv|longfield|blue|keeper": {
+   "sha256": "7b8954ea313f2947f436762d6b42f8b153cde46e92a17d9c4ce3afee94fbd0f3",
+   "goals": 1,
+   "score": {
+    "blue": 0,
+    "orange": 1
+   }
+  },
+  "ScreenEnv|longfield|orange|scripted": {
+   "sha256": "d68070883580025bf6698143eb0b5c89e5841485c2becade0ff582a21cea4183",
+   "goals": 1,
+   "score": {
+    "blue": 1,
+    "orange": 0
+   }
+  },
+  "ActionV2Env|basic|orange|chaser": {
+   "sha256": "ae3efca7bfcd20c19698a91b765c7f5950c2817ebc3a27e1d8e25009e77fb77d",
+   "goals": 2,
+   "score": {
+    "blue": 1,
+    "orange": 1
+   }
+  },
+  "ActionV2Env|longfield|blue|chaser_strong": {
+   "sha256": "53b8edae73d62c33b9eb02d82968922a6dcf0afe577842e5f2c87955e45ef07f",
+   "goals": 2,
+   "score": {
+    "blue": 0,
+    "orange": 2
+   }
+  },
+  "MatchEnv|basic|blue|scripted": {
+   "sha256": "877dc938d88c335c1529802eaeabe715a58f1ba9522c26a4c9f4d3c7eb27c76a",
+   "goals": 1,
+   "score": {
+    "blue": 0,
+    "orange": 1
+   }
+  },
+  "MatchEnv|longfield|orange|scripted": {
+   "sha256": "14a060f03e1996d78b91a37ded8ad1593ae660edf9a589a330fcb2e6fe3c4787",
+   "goals": 2,
+   "score": {
+    "blue": 2,
+    "orange": 0
+   }
+  }
+ },
+ "regenerated": "2026-12-08 blue/orange symmetry fix (docs/handoff/GSB-SIM-FIDELITY-REPORT.md section 7; backup live_artifacts/backup_symmetry_20261208_015503): mechanics/vehicle.py dodge spin and air-control torque are now relative to the car's nose, envs/screen_env.py converts the screen stick with the car's nose direction.  Only episodes with an orange car that steers or dodges change; blue-only behaviour is bit-identical.",
+ "regenerated_shot_proxy_fix": "2026-12-08 rewards/v3.py _shot_proxy units fix (the alignment gate is now a cosine; backup live_artifacts/backup_training_p0_20261208_021616). Only the 4 ScreenEnv cases change and only through the reward: with shot_proxy_legacy_units=True they reproduce the previous hashes bit-for-bit (tests/baselines/field_regression_fingerprint_shot_proxy_legacy.json); goals, scores, observations and positions are unchanged.",
+ "regenerated_physics_rules": "2026-12-10 game-rule physics (GSB-PHYSICS-PROBE.md; backup live_artifacts/backup_physics_rules_20261210): boost refills while both axle probes touch a surface and boost is released; an airborne first press with a direction is a dodge; the action bridge holds a dodge's direction 6 frames before Jump (in-game probe: 4/4 dodges).",
+ "regeneration_log": [
+  "2026-12-10 live/sim boost fuel: integrated with game rules + full_tank HUD icon (GSB-PHYSICS-PROBE.md) (previous baselines: live_artifacts\\baseline_backups\\20261210-113332)",
+  "2026-12-10 GSB-SIM-MATCH-GAME.md: game-matched simulator - S.C. Field rounded corners (390 floor / 339.35 ceiling) with wall and ceiling driving (sticky 923), air control toward the screen stick (525 deg/s), turnaround instead of reverse, dodge needs the direction pre-held, dodge 980 cm/s, boost cap 1600 / accel 2500, coasting = 1.3 x brake curve, turnaround sprite box; robustness switches default off (previous baselines: live_artifacts\\baseline_backups\\20261210-121602)",
+  "2026-12-10 scripted bots execute through the game input (ActionBridge + raw stick: no reverse, dodge pre-hold); GSB-SIM-MATCH-GAME.md follow-up (previous baselines: live_artifacts\\baseline_backups\\20261210-123115)",
+  "2026-12-10 car resting on nose/tail tips onto its wheels (game behaviour; GSB-SIM-MATCH-GAME.md difference 4) (previous baselines: live_artifacts\\baseline_backups\\20261210-123554)",
+  "2026-12-10 car resting on nose/tail/roof on the floor tips onto its wheels (game behaviour; GSB-SIM-MATCH-GAME.md difference 4) (previous baselines: live_artifacts\\baseline_backups\\20261210-124323)",
+  "2026-12-10 S.C. Field kickoff layout re-read with the corrected live scale: 866/1733 cm, ball offset 50 (GSB-LIVE-CALIBRATION-SCALE.md) (previous baselines: live_artifacts\\baseline_backups\\20261210-130530)",
+  "2026-12-10 after kickoff-layout + live detector pin (no sim change since previous regeneration expected) (previous baselines: live_artifacts\\baseline_backups\\20261210-131223)"
+ ]
+}

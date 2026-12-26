@@ -1,0 +1,5 @@
+# keep every file byte for byte (some tests check sha256)
+* -text
+*.pyd binary
+*.npz binary
+*.pt binary

@@ -1,0 +1,113 @@
+{
+  "checkpoint": {
+    "checkpoint_every": 25,
+    "keep_every": 100,
+    "keep_last": 5
+  },
+  "curriculum": [
+    {
+      "name": "B_selfplay_plus_strong",
+      "ratios": {
+        "best": 0.0,
+        "historical": 0.3,
+        "latest": 0.4,
+        "scripted": 0.3
+      },
+      "scripted_opponents": [
+        "chaser",
+        "chaser_strong",
+        "keeper"
+      ],
+      "start_fraction": 0.0
+    }
+  ],
+  "env": {
+    "arena": "scfield",
+    "episode_seconds": 120.0,
+    "max_goals": 99,
+    "orange_probability": 0.5,
+    "action_repeat": 3,
+    "obs_delay_max_steps": 3,
+    "obs_drop_max": 0.3,
+    "heading_mode": "window",
+    "velocity_mode": "frame",
+    "stop_frac_max": 0.5,
+    "random_start_prob": 0.5,
+    "random_restart_after_goal": true,
+    "mirror_blue": true,
+    "memory": true,
+    "opponent_decide_every": 3
+  },
+  "eval": {
+    "anchor_rating": 1000.0,
+    "base_seed": 100000,
+    "colours": [
+      "orange",
+      "blue"
+    ],
+    "episode_seconds": 120.0,
+    "episodes_per_opponent": 4,
+    "eval_every": 50,
+    "greedy": true,
+    "max_goals": 99,
+    "opponents": [
+      "chaser_strong",
+      "chaser",
+      "keeper",
+      "scripted"
+    ],
+    "paired": true,
+    "promotion_colour": "orange"
+  },
+  "init_from": "evaluation_artifacts/auto_strength/live_v5_init/v5_iter_000100.npz",
+  "init_reset_value_head": false,
+  "iterations": 100000,
+  "league": {
+    "admission_min_eval_score": null,
+    "elo_k": 16.0,
+    "include_init_policy": false,
+    "max_snapshots": 30,
+    "min_snapshot_gap": 10,
+    "pfsp": true,
+    "pfsp_exponent": 2.0,
+    "pfsp_weighting": "hard",
+    "snapshot_every": 25,
+    "snapshot_greedy": false,
+    "win_rate_prior_games": 2.0
+  },
+  "ppo": {
+    "advantage_normalisation": "minibatch",
+    "clip_ratio": 0.2,
+    "entropy_coef": 0.01,
+    "final_learning_rate": 0.0001,
+    "gae_lambda": 0.95,
+    "gamma": 0.995,
+    "hidden_sizes": [
+      256,
+      256
+    ],
+    "learning_rate": 0.00015,
+    "max_grad_norm": 0.5,
+    "minibatch_size": 256,
+    "n_envs": 8,
+    "normalise_observations": true,
+    "normaliser_update": "raw",
+    "reward_scaling": "return_std",
+    "reward_scaling_clip": 50.0,
+    "reward_scaling_min_std": 0.1,
+    "rollout_steps": 256,
+    "update_epochs": 4,
+    "value_clip": 0.2,
+    "value_clip_enabled": false,
+    "value_coef": 0.5
+  },
+  "reward": {
+    "hold_mode": "potential",
+    "hold_potential": 0.3,
+    "shot_proxy_legacy_units": false
+  },
+  "run_name": "live_v5m",
+  "schedule_iterations": 4000,
+  "schema_version": "gsb.train_league.config.v2",
+  "seed": 2030
+}

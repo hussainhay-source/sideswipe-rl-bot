@@ -1,0 +1,217 @@
+{
+  "checkpoint": {
+    "checkpoint_every": 6,
+    "keep_every": 25,
+    "keep_last": 5
+  },
+  "curriculum": [
+    {
+      "name": "B_selfplay_plus_strong",
+      "ratios": {
+        "best": 0.0,
+        "champion": 0.1,
+        "historical": 0.3,
+        "latest": 0.4,
+        "scripted": 0.2
+      },
+      "scripted_opponents": [
+        "chaser",
+        "chaser_strong",
+        "keeper",
+        "expert"
+      ],
+      "start_fraction": 0.0
+    }
+  ],
+  "env": {
+    "absolute_ground": true,
+    "act_delay_max_steps": 3,
+    "act_delay_min_steps": 1,
+    "action_repeat": 3,
+    "arena": "scfield",
+    "decision_jitter": 0.4,
+    "episode_seconds": 120.0,
+    "game_rules": true,
+    "heading_mode": "window",
+    "max_goals": 99,
+    "memory": true,
+    "mirror_blue": true,
+    "obs_delay_max_steps": 3,
+    "obs_delay_min_steps": 1,
+    "obs_drop_max": 0.3,
+    "obs_noise": 1.0,
+    "opponent_decide_every": 3,
+    "orange_probability": 0.5,
+    "physics_randomization": 0.5,
+    "random_restart_after_goal": false,
+    "random_start_prob": 0.3,
+    "school": {
+      "adaptive": 0.75,
+      "adaptive_floor": {
+        "school_aerial_shot": 0.5,
+        "school_aerial_touch": 0.5,
+        "school_clear_shot": 0.6,
+        "school_dodge": 0.5,
+        "school_kickoff": 0.6,
+        "school_power_shot": 0.6,
+        "school_real": 0.8,
+        "school_real_attack": 0.8,
+        "school_shadow": 0.8
+      },
+      "air_touch": 0.5,
+      "air_touch_max": 4,
+      "down": 0.1,
+      "drill_prob": 0.65,
+      "levels": {
+        "school_aerial_shot": 2,
+        "school_aerial_touch": 2,
+        "school_air_run": 1,
+        "school_attack": 2,
+        "school_clear_shot": 1,
+        "school_dodge": 2,
+        "school_dribble": 2,
+        "school_keep_up": 1,
+        "school_kickoff": 3,
+        "school_power_shot": 1,
+        "school_real": 2,
+        "school_real_attack": 1,
+        "school_recover": 3,
+        "school_save": 3,
+        "school_save_counter": 1,
+        "school_shadow": 2
+      },
+      "mix": {
+        "1": {
+          "1": 0.7,
+          "2": 0.2,
+          "3": 0.1
+        },
+        "2": {
+          "1": 0.2,
+          "2": 0.6,
+          "3": 0.2
+        },
+        "3": {
+          "1": 0.1,
+          "2": 0.2,
+          "3": 0.7
+        }
+      },
+      "up": 0.6,
+      "weights": {
+        "school_aerial_shot": 12.0,
+        "school_aerial_touch": 10.0,
+        "school_air_run": 3.0,
+        "school_attack": 10.0,
+        "school_clear_shot": 8.0,
+        "school_dodge": 10.0,
+        "school_dribble": 6.0,
+        "school_keep_up": 6.0,
+        "school_kickoff": 12.0,
+        "school_power_shot": 10.0,
+        "school_real": 18.0,
+        "school_real_attack": 16.0,
+        "school_recover": 6.0,
+        "school_save": 12.0,
+        "school_save_counter": 8.0,
+        "school_shadow": 18.0
+      },
+      "window": 200
+    },
+    "stop_frac_max": 0.3,
+    "velocity_mode": "frame"
+  },
+  "eval": {
+    "anchor_rating": 1000.0,
+    "base_seed": 100000,
+    "colours": [
+      "orange",
+      "blue"
+    ],
+    "episode_seconds": 120.0,
+    "episodes_per_opponent": 4,
+    "eval_every": 12,
+    "greedy": true,
+    "max_goals": 99,
+    "opponents": [
+      "chaser_strong",
+      "chaser",
+      "keeper",
+      "scripted",
+      "expert"
+    ],
+    "paired": true,
+    "promotion_colour": "orange"
+  },
+  "init_reset_value_head": false,
+  "iterations": 100000,
+  "league": {
+    "admission_min_eval_score": null,
+    "champions": [
+      "models/v9n/iter_003456.npz",
+      "models/v9n/iter_003072.npz",
+      "models/v9n/iter_007230.npz"
+    ],
+    "elo_k": 16.0,
+    "include_init_policy": false,
+    "max_snapshots": 30,
+    "min_snapshot_gap": 3,
+    "pfsp": true,
+    "pfsp_exponent": 2.0,
+    "pfsp_weighting": "hard",
+    "snapshot_every": 6,
+    "snapshot_greedy": false,
+    "win_rate_prior_games": 2.0
+  },
+  "ppo": {
+    "advantage_normalisation": "minibatch",
+    "clip_ratio": 0.2,
+    "critic_hidden_sizes": [
+      1024,
+      1024,
+      1024
+    ],
+    "entropy_coef": 0.02,
+    "final_learning_rate": 0.0002,
+    "gae_lambda": 0.95,
+    "gamma": 0.995,
+    "hidden_sizes": [
+      1024,
+      1024,
+      1024
+    ],
+    "learning_rate": 0.0002,
+    "max_grad_norm": 0.5,
+    "minibatch_size": 8192,
+    "n_envs": 8,
+    "normalise_observations": true,
+    "normaliser_update": "raw",
+    "reward_scaling": "return_std",
+    "reward_scaling_clip": 50.0,
+    "reward_scaling_min_std": 0.1,
+    "rollout_steps": 4096,
+    "update_epochs": 2,
+    "value_clip": 0.2,
+    "value_clip_enabled": false,
+    "value_coef": 0.5
+  },
+  "reward": {
+    "ball_goal_potential": 0.5,
+    "defence_scale": 3.0,
+    "goalside_potential": 0.3,
+    "hold_mode": "potential",
+    "hold_potential": 0.3,
+    "manoeuvre_scale": 0.0,
+    "opponent_shot_scale": 2.5,
+    "shot_proxy_ballistic": true,
+    "shot_proxy_legacy_units": false,
+    "shot_proxy_scale": 2.5,
+    "touch_height": 1.0,
+    "touch_height_attack": true,
+    "touch_height_cap": 3
+  },
+  "run_name": "selfplay",
+  "schedule_iterations": 250,
+  "schema_version": "gsb.train_league.config.v2",
+  "seed": 6181
+}

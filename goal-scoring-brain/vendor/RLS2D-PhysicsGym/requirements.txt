@@ -1,0 +1,7 @@
+box2d>=2.3.10
+gymnasium>=1.0
+numpy>=1.24
+
+# optional
+matplotlib>=3.7
+pytest>=7.0

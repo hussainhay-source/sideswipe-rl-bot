@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+build/
+goal-scoring-brain/training_runs/
+goal-scoring-brain/evaluation_artifacts/
+goal-scoring-brain/live_artifacts/
+goal-scoring-brain/live/launcher_config.json
+*.log

@@ -1,0 +1,167 @@
+[
+ {
+  "relative_path": ".gitattributes",
+  "size": 32,
+  "sha256": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651"
+ },
+ {
+  "relative_path": ".github/workflows/tests.yml",
+  "size": 567,
+  "sha256": "acf9745118e051e92594ad883017c82594c80179ef33aa3d279b7d4710386cb6"
+ },
+ {
+  "relative_path": ".gitignore",
+  "size": 276,
+  "sha256": "25d8ce6f2d5764c162b7d75b0fdf4d9d3faac028b16e2ca98afb202d7817eda5"
+ },
+ {
+  "relative_path": "collision_matrix.json",
+  "size": 1096,
+  "sha256": "c2d66f77dcb7f3c5a3560d9fc5deffd426a77e2c76d192fe8b2ad4519c75e314"
+ },
+ {
+  "relative_path": "conftest.py",
+  "size": 169,
+  "sha256": "c4e0727eae5f15700c4037e77a1e64ca7716c962c02a74ab1f5e69f9358041a6"
+ },
+ {
+  "relative_path": "docs/arena.png",
+  "size": 15298,
+  "sha256": "461f8b4938f375da0f613f6148c075e163097e96eb5e095ff60e4c3682fd4d88"
+ },
+ {
+  "relative_path": "docs/arenas.png",
+  "size": 39268,
+  "sha256": "f20e0e3954d04b6ea2c790defc9d7f372f8bd6161d0105ee9a9090f7254c5456"
+ },
+ {
+  "relative_path": "docs/CALIBRATION.md",
+  "size": 4177,
+  "sha256": "fdc0bb150006873030f21065e9c3cfd570d86e22820a805ef98aed17c37c36e0"
+ },
+ {
+  "relative_path": "docs/EXTRACTION.md",
+  "size": 3610,
+  "sha256": "5b7dd42d30b810568350484a449d35ecc97bcefd1b1bd9dc60b6d9d70c4f09db"
+ },
+ {
+  "relative_path": "docs/PHYSICS.md",
+  "size": 14623,
+  "sha256": "54a90834d5fdd0cc494b8709ac617298d27dd1e45ddad9e0367dd130649be80f"
+ },
+ {
+  "relative_path": "LICENSE",
+  "size": 1067,
+  "sha256": "6ccef1eb17a7d81db7fc672764059968c59721a2bc17167cd0da4e7e8f17febf"
+ },
+ {
+  "relative_path": "physics.json",
+  "size": 10949,
+  "sha256": "4613beb11396b613e237eb6118b15660f5fce337b90d00bc82f0568c640c4a91"
+ },
+ {
+  "relative_path": "README.md",
+  "size": 10046,
+  "sha256": "0740f2516249d5f9a2c57c73a7c1e27e8d72454cffda2566f86e6a8bc86f9530"
+ },
+ {
+  "relative_path": "requirements.txt",
+  "size": 81,
+  "sha256": "99402bf57e812b219a5343f5da55c1ce07d66d73f0dc833202a32f062a404ef8"
+ },
+ {
+  "relative_path": "sideswipe/__init__.py",
+  "size": 650,
+  "sha256": "a8cb6d81c954473b5e746b9bede899be8aad09d8290341ddd46e5e2cc6186b6f"
+ },
+ {
+  "relative_path": "sideswipe/arena.py",
+  "size": 3310,
+  "sha256": "9fc9f9e3ea5a0493721dad8b877fbf5fb8c46a1d95e65963f4ee5590f92320e3"
+ },
+ {
+  "relative_path": "sideswipe/arena_spec.py",
+  "size": 4588,
+  "sha256": "9ea516105c840f37e24b482d9e97e6fbdfb45b320f3c093726af97b8a8a89e2b"
+ },
+ {
+  "relative_path": "sideswipe/baseline.py",
+  "size": 3248,
+  "sha256": "5a1eeef0843ca87aaaae3c96eca38144ed58308b6150507b471d757862e3b302"
+ },
+ {
+  "relative_path": "sideswipe/curves.py",
+  "size": 1375,
+  "sha256": "5a6d165ffc5c4c954f6f826441bac85130f53c52e72af01c12ac8a59461464ca"
+ },
+ {
+  "relative_path": "sideswipe/data.py",
+  "size": 2588,
+  "sha256": "26c84c0a507cc08dc27683e2fd33f20723e40743a744491d91c626d1ac0c3774"
+ },
+ {
+  "relative_path": "sideswipe/env.py",
+  "size": 15360,
+  "sha256": "be14acb7d1caef49b604741acb1ec5d1bdd4b0c656ca6e430246d4fc4d9f256f"
+ },
+ {
+  "relative_path": "sideswipe/policy.py",
+  "size": 5667,
+  "sha256": "c03f665c2c0c85b59b10c55334629df54cae0a6516dbc9e9195c4c26ba2dfab6"
+ },
+ {
+  "relative_path": "sideswipe/render.py",
+  "size": 3251,
+  "sha256": "9aba52909b3d1fab11c801e3f6696874e499d7129494d1bdddda357e4e6c9a39"
+ },
+ {
+  "relative_path": "sideswipe/vehicle.py",
+  "size": 15488,
+  "sha256": "0ad876ee8b8b2d9c62334a2f24ded96ed3286d76aafe3cc366ba16c9fa7cfa09"
+ },
+ {
+  "relative_path": "sideswipe/world.py",
+  "size": 5744,
+  "sha256": "fa572dd023804bfa5909586abacb18c6ed8d64298c266930f77ca0552ebcc828"
+ },
+ {
+  "relative_path": "tests/test_arenas.py",
+  "size": 9187,
+  "sha256": "e008b2af4c17ff79f7a55f6c8d074bb4f0a0cd2d5944b881520c1a53e759e875"
+ },
+ {
+  "relative_path": "tests/test_physics.py",
+  "size": 6063,
+  "sha256": "13a5f6bfde6100c806fcfbe848d62549c9b7fc723f065a693a16f1be4251893b"
+ },
+ {
+  "relative_path": "tools/measure.py",
+  "size": 3994,
+  "sha256": "96f3c593a7433efb541883598e52e16acf36d0c84a233523ee34d71f5fdd4fa4"
+ },
+ {
+  "relative_path": "tools/ue4x.py",
+  "size": 9664,
+  "sha256": "886fee349a75efb261ef30ad6241c4e4bdc9c6e1ff1d1e1d04ae7399d1fead96"
+ },
+ {
+  "relative_path": "train/bc.py",
+  "size": 3922,
+  "sha256": "3085382b31b4fd24b028db449ad166d5c64109e85e97fcd78f8e87db833dc771"
+ },
+ {
+  "relative_path": "train/play.py",
+  "size": 3703,
+  "sha256": "6ce36d2643a9ca02ba6182d461028290a16800700048546acfaa6d3cadd67aab"
+ },
+ {
+  "relative_path": "train/reinforce.py",
+  "size": 6336,
+  "sha256": "74b719bb462af7c4cd469c1b92ed8b0d2b2452e95080cb361191e39b880418bd"
+ },
+ {
+  "relative_path": "train/sweep.py",
+  "size": 2919,
+  "sha256": "6ef852bb7c13c63be79967084d0af13d94e42133e4e5b16c0aa4390b76ad4d75"
+ }
+]

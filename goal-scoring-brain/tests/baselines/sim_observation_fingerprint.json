@@ -1,0 +1,187 @@
+{
+ "determinism_check": {
+  "identical": true,
+  "run1_json_sha256": "23409593872ba6804a785f576f6847c8a999427260643a60ba057ebac53d9b09",
+  "run2_json_sha256": "23409593872ba6804a785f576f6847c8a999427260643a60ba057ebac53d9b09",
+  "runs": 2
+ },
+ "environment": {
+  "Box2D": "2.3.10",
+  "gymnasium": "1.4.0",
+  "numpy": "2.4.6",
+  "python": "3.11.9"
+ },
+ "fingerprints": {
+  "episodes": [
+   {
+    "arena": "basic",
+    "team": "blue",
+    "opponent": "none",
+    "env_seed": 7,
+    "action_seed": 1000,
+    "steps": 300,
+    "end": "truncated",
+    "obs_dim": 52,
+    "policy_observation_sha256": "d623e4e8308bdf437c5662dee43045fda5393f7989c569e5f5a371da38fdfce8",
+    "bridge_observation_sha256": "4694d62e31bf7300798b90bb7844ca39eb094dd537da561f171439fc478db794",
+    "diagnostics_sha256": "2e0adcdc1c1c7b4f348cca5e3214467f18cee11ac0c656581154648d5381b98a",
+    "actions_sha256": "ad04f72f91159377def78c3c03630c1711c03b08494343e1db83f6e21e1bab04"
+   },
+   {
+    "arena": "basic",
+    "team": "blue",
+    "opponent": "chaser",
+    "env_seed": 8,
+    "action_seed": 1001,
+    "steps": 300,
+    "end": "truncated",
+    "obs_dim": 52,
+    "policy_observation_sha256": "d7767cd279b1357343698569847cbd99d9871561026bcff121c844864b66ce92",
+    "bridge_observation_sha256": "601c524f5171c3bf1b4d7bef862593de55ac8f965f3fc11b81c9ebae71b1236d",
+    "diagnostics_sha256": "633ba04b5d7601997dcd79560c3f0c6f862a850779d365e4a2c00ccf3d97e670",
+    "actions_sha256": "a5128ab7a7c7de1257d83976466e00db1c47d474cbc73448f4f6418be89eb9b9"
+   },
+   {
+    "arena": "basic",
+    "team": "orange",
+    "opponent": "none",
+    "env_seed": 9,
+    "action_seed": 1002,
+    "steps": 300,
+    "end": "truncated",
+    "obs_dim": 52,
+    "policy_observation_sha256": "25624403e668ee47dd389de03af0a9964bc24a7103d6b4ea84a25a24beabcc7a",
+    "bridge_observation_sha256": "84c716930090d45cc5d14504e169dce16deaf92c2d741f68e6d896dff3d1e7bb",
+    "diagnostics_sha256": "03b40d825162d4f48c6d521d29b4663a682c175bc0e85de0d2a55c216fb9c58b",
+    "actions_sha256": "80e4b16f7efa0bc49cf48ea5471957ee64df30c80e3a11bc38fbd2553d4c0773"
+   },
+   {
+    "arena": "basic",
+    "team": "orange",
+    "opponent": "chaser",
+    "env_seed": 10,
+    "action_seed": 1003,
+    "steps": 300,
+    "end": "truncated",
+    "obs_dim": 52,
+    "policy_observation_sha256": "93799a1a6e2cc266dba4d98cb8fc2df6ebb8fa20b94020996e36184cddadc46e",
+    "bridge_observation_sha256": "b588adeba6a74c0009de1358638d4e169200e733e103917532d968e19a6f05f3",
+    "diagnostics_sha256": "abbc0e523d15d6d7b81767928110827131ef9e617b2819150779e8560bf72259",
+    "actions_sha256": "51fe630c2b30c40f1dc1f50a8907a74e9da80cee77c901b2aa534ca31f53c174"
+   },
+   {
+    "arena": "longfield",
+    "team": "blue",
+    "opponent": "none",
+    "env_seed": 11,
+    "action_seed": 1004,
+    "steps": 300,
+    "end": "truncated",
+    "obs_dim": 52,
+    "policy_observation_sha256": "6808ebf63c008e11be7804e94d070d0d6e3678eab439d728e5a8b4c34cc10fc6",
+    "bridge_observation_sha256": "60eaf5a9f727ad476baa5aa5d46897e672f14379bebcd9b05d54b4b4179309cd",
+    "diagnostics_sha256": "461f46d31ee645d9bac1eadbb0763fd2d1817a9114bb40cd8c82bf26016752ba",
+    "actions_sha256": "6f614a1a469f6da4476e2e4540220b907745437d174d7fc4288a953d57f82535"
+   },
+   {
+    "arena": "longfield",
+    "team": "blue",
+    "opponent": "chaser",
+    "env_seed": 12,
+    "action_seed": 1005,
+    "steps": 300,
+    "end": "truncated",
+    "obs_dim": 52,
+    "policy_observation_sha256": "cd00d967e729b75cbffc57a1f4feaa5cadede7b0a14966795ad61b945b45300c",
+    "bridge_observation_sha256": "769a7e7cdc5b6bcd8b1e4fb4c98e0132f9f6d9d3eccdb6d51bf23693b6baee3f",
+    "diagnostics_sha256": "196b8a125e7c313922d4a4f5d5ff74e24c5e4c81f7267097fca700197cc6a7de",
+    "actions_sha256": "90e14d2480155dd6c5b08f92ed6408c658349928981b239de56b6551257a2bc9"
+   },
+   {
+    "arena": "longfield",
+    "team": "orange",
+    "opponent": "none",
+    "env_seed": 13,
+    "action_seed": 1006,
+    "steps": 300,
+    "end": "truncated",
+    "obs_dim": 52,
+    "policy_observation_sha256": "a63f97c2f1c163895579e3f78c666bd4a98ce33fa72db298c53b6fc437b7becb",
+    "bridge_observation_sha256": "d65df94826d1e35cc07a44b4171edb820e0f0cf168aeee1645eccad0127a9203",
+    "diagnostics_sha256": "c253170e526031015c8a7670a81b005a375fe2df34c421c458c7790cbb4ebc39",
+    "actions_sha256": "856e215969dab2c4f39fd739fc5a968da855d3fd1f8319b84efd45c1577bb9d2"
+   },
+   {
+    "arena": "longfield",
+    "team": "orange",
+    "opponent": "chaser",
+    "env_seed": 14,
+    "action_seed": 1007,
+    "steps": 300,
+    "end": "truncated",
+    "obs_dim": 52,
+    "policy_observation_sha256": "28bf72c0bc063f983ae6182f69c7fde376996a4628a9b3d67f9decbec5af9098",
+    "bridge_observation_sha256": "fd08c11dc7c43fac6e3b45ac051feed01291b61d880d061c9c918b712bb41894",
+    "diagnostics_sha256": "43e818168c8bc8cb5b22648058ab24c0695a270dd0d198e69911580c7ce8166a",
+    "actions_sha256": "b8c9ba2ff09bd937eb0d016832c6e2fa96a1b9517937bce877f0d45ad37d3424"
+   }
+  ],
+  "action_bridge": {
+   "cases": 600,
+   "sha256": "0694154573e64bd0c7e7fae3b024331fd7ef67391803256506a8f893dc83038c"
+  }
+ },
+ "generated": "2026-12-04",
+ "procedure": {
+  "action_seed": "1000 + index (numpy default_rng, uniform per head)",
+  "actions": "seeded random, never a checkpoint",
+  "arenas": [
+   "basic",
+   "longfield"
+  ],
+  "comparison": "exact (no rounding, no tolerance)",
+  "env": "envs.screen_env.ScreenEnv (offline; no capture, no input, no media)",
+  "env_seed": "7 + index",
+  "episode_seconds": 10.0,
+  "max_goals": 2,
+  "max_steps": 300,
+  "opponents": [
+   "none",
+   "chaser"
+  ],
+  "teams": [
+   "blue",
+   "orange"
+  ]
+ },
+ "schema": "gsb.s0.sim_observation_fingerprint.v1",
+ "source_sha256": {
+  "actions/v3.py": "84851caf4ee5330673f8748c620cc8556156dbc2d38f4cf96c53a8dff44d41ba",
+  "envs/action_v2_env.py": "4a65e77ce90393bc9157e09cf2a318c1585e1e500a15016c791d79beb8304c6b",
+  "envs/match_env.py": "7fcc34cd19a2ef47598b3a386cd5b224bab50c20d845bd71afc6e623365be5a9",
+  "envs/screen_env.py": "04bb16ddd394e14aa4d338cf6890aced9e8de7c79e6cb41b0ded66070f5112f0",
+  "live/bridge.py": "35ffa2351465a6ab045bb3c834bc3d98db8e78e98738383d91dd9990506d9e70",
+  "observations/screen.py": "75bec120c69b7ab5f7fb3708e76ee45c21fcee3d533630c3dc3e98d2afee0e4f",
+  "observations/v2.py": "cd11a9ec8b4d130b300ed1c7b243e2e161c674026102dc91a6bb6b1fff052987",
+  "observations/v3.py": "0cb7be259f3ce1902e45c0d8bca981a0983e369323b3bb1dca66d31b55155108",
+  "tests/test_sim_observation_fingerprint.py": "d864752b7d40969d7a80ef41a815a84fb59a4eac49f5211fad9571867af7b25d",
+  "vendor/RLS2D-PhysicsGym/physics.json": "4613beb11396b613e237eb6118b15660f5fce337b90d00bc82f0568c640c4a91"
+ },
+ "regenerated": "2026-12-08 blue/orange symmetry fix (docs/handoff/GSB-SIM-FIDELITY-REPORT.md section 7; backup live_artifacts/backup_symmetry_20261208_015503): mechanics/vehicle.py dodge spin and air-control torque are now relative to the car's nose, envs/screen_env.py converts the screen stick with the car's nose direction.  Only episodes with an orange car that steers or dodges change; blue-only behaviour is bit-identical.",
+ "source_sha256_at_regeneration": {
+  "envs/screen_env.py": "94f87c6ab485f3d0876b70f8f458f7955bdcb787d6d4fa386ba673a51ba0cd12",
+  "mechanics/vehicle.py": "be0e95c9dcfba0eff54fd5bf446a210f91fd7b019004e9a9223d50e44d7a28ea",
+  "live/bridge.py": "f165fd33aeb7565b7bc2313d4b7035876b1b9fc98aa8d3af4629d4efd2116730",
+  "vendor/RLS2D-PhysicsGym/physics.json": "4613beb11396b613e237eb6118b15660f5fce337b90d00bc82f0568c640c4a91"
+ },
+ "regenerated_physics_rules": "2026-12-10 game-rule physics (GSB-PHYSICS-PROBE.md; backup live_artifacts/backup_physics_rules_20261210): boost refills while both axle probes touch a surface and boost is released; an airborne first press with a direction is a dodge; the action bridge holds a dodge's direction 6 frames before Jump (in-game probe: 4/4 dodges).",
+ "regeneration_log": [
+  "2026-12-10 live/sim boost fuel: integrated with game rules + full_tank HUD icon (GSB-PHYSICS-PROBE.md) (previous baselines: live_artifacts\\baseline_backups\\20261210-113332)",
+  "2026-12-10 GSB-SIM-MATCH-GAME.md: game-matched simulator - S.C. Field rounded corners (390 floor / 339.35 ceiling) with wall and ceiling driving (sticky 923), air control toward the screen stick (525 deg/s), turnaround instead of reverse, dodge needs the direction pre-held, dodge 980 cm/s, boost cap 1600 / accel 2500, coasting = 1.3 x brake curve, turnaround sprite box; robustness switches default off (previous baselines: live_artifacts\\baseline_backups\\20261210-121602)",
+  "2026-12-10 scripted bots execute through the game input (ActionBridge + raw stick: no reverse, dodge pre-hold); GSB-SIM-MATCH-GAME.md follow-up (previous baselines: live_artifacts\\baseline_backups\\20261210-123115)",
+  "2026-12-10 car resting on nose/tail tips onto its wheels (game behaviour; GSB-SIM-MATCH-GAME.md difference 4) (previous baselines: live_artifacts\\baseline_backups\\20261210-123554)",
+  "2026-12-10 car resting on nose/tail/roof on the floor tips onto its wheels (game behaviour; GSB-SIM-MATCH-GAME.md difference 4) (previous baselines: live_artifacts\\baseline_backups\\20261210-124323)",
+  "2026-12-10 S.C. Field kickoff layout re-read with the corrected live scale: 866/1733 cm, ball offset 50 (GSB-LIVE-CALIBRATION-SCALE.md) (previous baselines: live_artifacts\\baseline_backups\\20261210-130530)",
+  "2026-12-10 after kickoff-layout + live detector pin (no sim change since previous regeneration expected) (previous baselines: live_artifacts\\baseline_backups\\20261210-131223)"
+ ]
+}

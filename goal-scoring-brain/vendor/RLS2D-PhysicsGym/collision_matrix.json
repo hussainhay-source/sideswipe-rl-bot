@@ -1,0 +1,86 @@
+{
+ "order": [
+  "Car",
+  "Dynamic",
+  "StaticLevel",
+  "Ball",
+  "Bullet",
+  "Fin",
+  "Wheel",
+  "Goal",
+  "ForceField_Car",
+  "ForceField_Ball",
+  "NonStickyStatic",
+  "AudioSurface",
+  "Ring",
+  "StaticLevel_CarOnly"
+ ],
+ "categories": {
+  "Car": [
+   "Dynamic",
+   "Ball",
+   "StaticLevel",
+   "ForceField_Car",
+   "NonStickyStatic",
+   "Car",
+   "Goal",
+   "StaticLevel_CarOnly"
+  ],
+  "Dynamic": [
+   "Ball",
+   "Bullet",
+   "StaticLevel",
+   "ForceField_Car",
+   "ForceField_Ball"
+  ],
+  "StaticLevel": [
+   "Car",
+   "Ball",
+   "Bullet",
+   "Dynamic"
+  ],
+  "Ball": [
+   "Car",
+   "Dynamic",
+   "StaticLevel",
+   "Fin",
+   "Wheel",
+   "Goal",
+   "ForceField_Ball",
+   "NonStickyStatic"
+  ],
+  "Bullet": [
+   "Bullet",
+   "Dynamic",
+   "StaticLevel"
+  ],
+  "Fin": [
+   "Ball"
+  ],
+  "Wheel": [
+   "Ball"
+  ],
+  "Goal": [
+   "Ball",
+   "Car"
+  ],
+  "ForceField_Car": [
+   "Car",
+   "Dynamic"
+  ],
+  "ForceField_Ball": [
+   "Ball",
+   "Dynamic"
+  ],
+  "NonStickyStatic": [
+   "Car",
+   "Ball"
+  ],
+  "AudioSurface": [],
+  "Ring": [],
+  "StaticLevel_CarOnly": [
+   "Car",
+   "Dynamic"
+  ]
+ }
+}

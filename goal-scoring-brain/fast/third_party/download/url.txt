@@ -1,0 +1,2 @@
+https://files.pythonhosted.org/packages/98/c2/ab05b5329dc4416b5ee5530f0625a79c394a3e3c10abe0812b9345256451/box2d-py-2.3.8.tar.gz
+bdacfbbc56079bb317548efe49d3d5a86646885cc27f4a2ee97e4b2960921ab7
